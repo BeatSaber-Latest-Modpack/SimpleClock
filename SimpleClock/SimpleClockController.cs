@@ -57,10 +57,13 @@ namespace SimpleClock
                 if (_screen != null)
                 {
                     //Create text
-                    _clockText = BeatSaberUI.CreateText(
+                    _clockText = BeatSaberUI.CreateCurvedUIText(
                         _screen.gameObject.GetComponent<RectTransform>(),
                         GetCurrentTime(),
-                        new Vector2(0, 0)
+                        new Vector2(0.5f, 0.5f),     //anchorMin
+                        new Vector2(0.5f, 0.5f),     //anchorMax
+                        Vector2.zero,                //anchoredPosition
+                        new Vector2(60f, 10f)        //sizeDelta
                     );
 
                     //Check if text was made. else throw error.
