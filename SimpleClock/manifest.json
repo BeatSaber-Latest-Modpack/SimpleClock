@@ -3,9 +3,9 @@
   "id": "SimpleClock",
   "name": "SimpleClock",
   "author": "MadSquids",
-  "version": "1.0.1",
+  "version": "1.0.1+modpack.1",
   "description": "This mod adds a clock to your game based on your system's time.",
-  "gameVersion": "1.39.1",
+  "gameVersion": "1.46.0",
   "dependsOn": {
     "BSIPA": "^4.3.0",
     "BeatSaberMarkupLanguage": "^1.12.0",
